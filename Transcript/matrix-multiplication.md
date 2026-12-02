@@ -1,4 +1,4 @@
-We want to write this monstronsety out in terms of its matrix indices.
+We want to write this monstrosity out in terms of its matrix indices.
 So first, let's just remind ourselves how matrix indices work.
 
 Consider some arbitrary matrix A, and define C as its product with our projector matrix Pi.

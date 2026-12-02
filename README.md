@@ -13,30 +13,30 @@ I mentioned some asthetic and color choices, and asked it to always edit skills 
 Everything outside of the [.github](.github/) and [VideoScripts](VideoScripts/) folders are written by me.
 I then asked copilot (using the skills) to create videos using manim from my prompts in [VideoPrompts](VideoPrompts/), and had a little back and forth with it.
 So I had a video file for each prompt file.
-I then used Clipchamp to stitch them together and line them up with my spoken audio.
+I then used Clipchamp to stitch them together and line them up with text-to-speech audio available in Clipchamp.
+(I had originally recorded myself, but decided to go with the AI voice instead).
 
 Specifically,
 I wrote a prompt for each clip (`VideoPrompts/<identifier>.md`).
 I then asked copilot to create a manim video from the prompt (`VideoFiles/<identifier>.mp4`, gitignored).
 I wrote what I planned to say for each such clip (`Transcript/<identifier>.md`).
-I then recorded myself for each clip (`AudioFiles/<identifier>.wav`, gitignored).
-I then put everything together in Clipchamp and made some minor edits.
+I then put everything together in Clipchamp, used Clipchamp to create spoken audio from the transcripts, and made some minor edits.
 Here is the identifer order:
 
 1. title-screen
-2. crazy-formula
-3. page-curves-paper.png (not manim, so no prompt; I just recorded my screen)
-4. defining-the-problem
-5. matrix-multiplication
-6. problem-in-indices
-7. weingarten (not manim, so no prompt; I just recorded my screen)
-8. asymptotic-problem
-9. polynomial
-10. symmetry
-11. symmetry-proof
-12. expand-polynomial-equations
-13. integer-sequence
-14. oeis (not manim, so no prompt; I just recorded my screen)
-15. candidate-solution
-16. appendix
-17. outro (not manim, so no prompt; I just recorded my screen)
+2. ai-disclosure (not manim, so no prompt; I just recorded my screen)
+3. crazy-formula
+4. page-curves-paper.png (not manim, so no prompt; I just recorded my screen)
+5. defining-the-problem
+6. matrix-multiplication
+7. problem-in-indices
+8. weingarten (not manim, so no prompt; I just recorded my screen)
+9. asymptotic-problem
+10. polynomial
+11. symmetry
+12. symmetry-proof
+13. expand-polynomial-equations
+14. integer-sequence
+15. oeis (not manim, so no prompt; I just recorded my screen)
+16. candidate-solution
+17. appendix
